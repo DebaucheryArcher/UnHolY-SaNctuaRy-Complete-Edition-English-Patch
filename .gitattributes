@@ -1,0 +1,6 @@
+*.dat binary
+*.bat -text
+*.html -text
+*.ps1 -text
+*.txt -text
+*.md text eol=lf
