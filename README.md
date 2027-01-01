@@ -4,7 +4,7 @@
 
 This unofficial patch translates the in-game interface, story scenes, both endings and credits. It adds English subtitles for selected voiced dialogue and includes an English version of the manual's Story & Characters section.
 
-You need your own Japanese copy of **UnHolY SaNctuaRy Complete Ver.** Close the game before installing. The installer identifies your edition from the game data, even if the Japanese filename looks garbled.
+You need your own Japanese copy of **UnHolY SaNctuaRy Complete Ver.** Close the game before installing. The installer identifies your version from the game data, even if the Japanese filename looks garbled.
 
 ## Downloads
 
